@@ -1,0 +1,30 @@
+[
+  {
+    "id": "blogs/nlp/stopwords-and-text-cleaning.md",
+    "category": "nlp",
+    "title": "Stopwords and Text Cleaning",
+    "description": "## Introduction  As we delve into the world of Natural Language Processing (NLP), a crucial question arises: how do we effectively clean and preproces...",
+    "date": "2026-03-26",
+    "tags": [
+      "nlp",
+      "tutorial"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/nlp/stopwords-and-text-cleaning.md"
+  },
+  {
+    "id": "blogs/nlp/word-embeddings-deep-dive.md",
+    "category": "nlp",
+    "title": "Word Embeddings Deep Dive: From Word2Vec to Contextual Representations",
+    "description": "Explore the evolution of word embeddings — from static Word2Vec and GloVe to dynamic contextual embeddings from ELMo and BERT.",
+    "date": "2026-01-20",
+    "tags": [
+      "word-embeddings",
+      "word2vec",
+      "bert",
+      "nlp"
+    ],
+    "readTime": "11 min",
+    "file": "blogs/nlp/word-embeddings-deep-dive.md"
+  }
+]
